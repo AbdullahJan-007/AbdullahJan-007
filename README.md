@@ -8,13 +8,13 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/abdullah-jan-128587343">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Profile-18181B?style=flat-square&logo=linkedin&logoColor=E07A5F&labelColor=111114" />
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=linkedin&logoColor=E07A5F" />
   </a>
   <a href="mailto:abdullahjadoon0070@gmail.com">
-    <img alt="Email" src="https://img.shields.io/badge/Email-abdullahjadoon0070%40gmail.com-18181B?style=flat-square&logo=gmail&logoColor=E07A5F&labelColor=111114" />
+    <img alt="Email" src="https://img.shields.io/badge/Email-18181B?style=flat-square&logo=gmail&logoColor=E07A5F" />
   </a>
   <a href="https://wa.me/923115696266">
-    <img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-%2B92%203115696266-18181B?style=flat-square&logo=whatsapp&logoColor=E07A5F&labelColor=111114" />
+    <img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-18181B?style=flat-square&logo=whatsapp&logoColor=E07A5F" />
   </a>
 </p>
 
