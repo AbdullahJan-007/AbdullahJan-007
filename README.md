@@ -123,4 +123,5 @@ Client builds and private products currently in active development.
 Open to full-stack engineering roles and technical collaborations.
 
 - LinkedIn: [linkedin.com/in/abdullah-jan-128587343](https://www.linkedin.com/in/abdullah-jan-128587343)
-- GitHub: [github.com/AbdullahJan-007](https://github.com/AbdullahJan-007)
+- Email: [abdullahjadoon0070@gmail.com](mailto:abdullahjadoon0070@gmail.com)
+- Phone: [+92 3115696266](tel:+923115696266)
