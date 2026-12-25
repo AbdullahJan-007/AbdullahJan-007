@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="210" viewBox="0 0 580 210" role="img" aria-labelledby="title desc">
+  <title id="title">ProjectCompass</title>
+  <desc id="desc">FYP idea and supervisor recommendation engine with pgvector archive search.</desc>
+  <rect x="0.5" y="0.5" width="579" height="209" rx="10" fill="#111114" stroke="#27272A" stroke-width="1"/>
+  <text x="28" y="36" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#E07A5F">AI SYSTEMS &amp; RAG</text>
+  <rect x="498" y="21" width="54" height="22" rx="4" fill="#18181B" stroke="#27272A" stroke-width="1"/>
+  <circle cx="511" cy="32" r="2.5" fill="#E07A5F"/>
+  <text x="520" y="35.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" letter-spacing="0.6" fill="#D4D4D8">LIVE</text>
+  <text x="28" y="70" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4" fill="#FAFAFA">ProjectCompass</text>
+  <text x="28" y="99" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#A1A1AA">FYP idea and supervisor recommendation engine with</text>
+  <text x="28" y="119" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#A1A1AA">explainable feasibility scoring, anti-duplicate archive</text>
+  <text x="28" y="139" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#A1A1AA">search, and automated project roadmaps.</text>
+  <rect x="28" y="162" width="66" height="24" rx="5" fill="#18181B" stroke="#27272A" stroke-width="1"/>
+  <text x="61" y="178" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#D4D4D8">Next.js</text>
+  <rect x="102" y="162" width="62" height="24" rx="5" fill="#18181B" stroke="#27272A" stroke-width="1"/>
+  <text x="133" y="178" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#D4D4D8">Prisma</text>
+  <rect x="172" y="162" width="88" height="24" rx="5" fill="#18181B" stroke="#27272A" stroke-width="1"/>
+  <text x="216" y="178" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#D4D4D8">PostgreSQL</text>
+  <rect x="268" y="162" width="76" height="24" rx="5" fill="#18181B" stroke="#27272A" stroke-width="1"/>
+  <text x="306" y="178" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#D4D4D8">pgvector</text>
+</svg>

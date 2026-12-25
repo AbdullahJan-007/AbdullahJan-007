@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="144" viewBox="0 0 1200 144" role="img" aria-labelledby="title desc">
+  <title id="title">DarziOS</title>
+  <desc id="desc">Offline-first tailoring workshop ERP and digital naap ledger.</desc>
+  <rect x="0.5" y="0.5" width="1199" height="143" rx="10" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
+  <rect x="24" y="24" width="3" height="96" rx="1.5" fill="#C2593F"/>
+  <!-- Left content column -->
+  <text x="44" y="36" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#C2593F">TAILORING ERP · SECURITY &amp; FRONTEND</text>
+  <text x="44" y="65" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="-0.4" fill="#09090B">DarziOS</text>
+  <text x="44" y="90" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#52525B">Offline-first tailoring workshop ERP and digital naap ledger with SQLCipher AES-256 SQLite,</text>
+  <text x="44" y="109" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#52525B">delta sync outbox, Fastify API, PostgreSQL 16 RLS tenant isolation, and active-CNIC shop-lock.</text>
+  <!-- Divider -->
+  <line x1="788" y1="24" x2="788" y2="120" stroke="#E4E4E7" stroke-width="1"/>
+  <!-- Right status & pills -->
+  <rect x="814" y="22" width="172" height="22" rx="4" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="900" y="36.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" letter-spacing="0.6" fill="#52525B">IN PROGRESS · PRIVATE</text>
+  <!-- Pill row 1 -->
+  <rect x="814" y="60" width="142" height="24" rx="5" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="885" y="76" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#27272A">React Native (Expo)</text>
+  <rect x="964" y="60" width="80" height="24" rx="5" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="1004" y="76" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#27272A">SQLCipher</text>
+  <rect x="1052" y="60" width="66" height="24" rx="5" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="1085" y="76" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#27272A">Fastify</text>
+  <!-- Pill row 2 -->
+  <rect x="814" y="92" width="136" height="24" rx="5" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="882" y="108" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#27272A">PostgreSQL 16 RLS</text>
+  <rect x="958" y="92" width="108" height="24" rx="5" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="1012" y="108" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#27272A">Cloudflare R2</text>
+</svg>

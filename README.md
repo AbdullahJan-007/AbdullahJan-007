@@ -1,95 +1,126 @@
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&text=Abdullah%20Jan&fontSize=55&fontColor=ffffff&animationp"/>
-</p>
-
-<h2 align="center">Aspiring Software Engineer | Full Stack Developer</h2>
-
-<p align="center">
-Building scalable web applications with modern technologies.
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="Abdullah Jan - Software Engineer, Full-Stack Systems" src="./assets/hero-dark.svg" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/abdullah-jan-128587343">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoe"/>
-</a>
+  <a href="https://www.linkedin.com/in/abdullah-jan-128587343">
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=linkedin&logoColor=E07A5F" />
+  </a>
+  <a href="https://github.com/AbdullahJan-007">
+    <img alt="GitHub" src="https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=E07A5F" />
+  </a>
 </p>
 
----
-
-## About Me
-
-Computer Science student with hands-on experience in Full Stack Development through multiple internships and production-ready projects.
-
-Skilled in designing and developing modern web applications using Next.js, React.js, TypeScript, PostgreSQL, MongoDB, and Prisma ORM.
-
-Passionate about building scalable software, solving real-world problems, and continuously improving as a software engineer.
+I build web systems and developer tools. My public web apps run on Vercel. My Next.js security and caching tools are free open-source releases on npm and Open VSX.
 
 ---
 
-## Tech Stack
+## Selected Public Work
+
+Public web apps deployed on Vercel and free open-source tools on npm and Open VSX.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/card-scholar-lens-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/card-scholar-lens-light.svg" />
+        <img alt="Scholar-Lens project card" src="./assets/card-scholar-lens-dark.svg" width="100%" />
+      </picture>
+    </td>
+    <td width="50%" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/card-aether-agent-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/card-aether-agent-light.svg" />
+        <img alt="AETHER-Agent project card" src="./assets/card-aether-agent-dark.svg" width="100%" />
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/card-projectcompass-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/card-projectcompass-light.svg" />
+        <img alt="ProjectCompass project card" src="./assets/card-projectcompass-dark.svg" width="100%" />
+      </picture>
+    </td>
+    <td width="50%" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/card-rsc-sentinel-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/card-rsc-sentinel-light.svg" />
+        <img alt="rsc-sentinel project card" src="./assets/card-rsc-sentinel-dark.svg" width="100%" />
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/card-cache-inspector-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/card-cache-inspector-light.svg" />
+        <img alt="Cache-Inspector-Scan project card" src="./assets/card-cache-inspector-dark.svg" width="100%" />
+      </picture>
+    </td>
+    <td width="50%" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/card-food-delivery-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/card-food-delivery-light.svg" />
+        <img alt="Food-Delivery Ops Console project card" src="./assets/card-food-delivery-dark.svg" width="100%" />
+      </picture>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Client Work & Private Systems
+
+Client builds and private products currently in active development.
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,nodejs,postgres,mongodb,prisma,tailwind,cpp,gitp"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/private-cyber-cortex-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/private-cyber-cortex-light.svg" />
+    <img alt="Cyber Cortex Technologies - End-to-end full-stack platform" src="./assets/private-cyber-cortex-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/private-darzios-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/private-darzios-light.svg" />
+    <img alt="DarziOS - Offline-first tailoring workshop ERP" src="./assets/private-darzios-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/private-mangva-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/private-mangva-light.svg" />
+    <img alt="MANGVA - Hyperlocal multi-role delivery platform" src="./assets/private-mangva-dark.svg" width="100%" />
+  </picture>
 </p>
 
 ---
 
-## Featured Projects
+## Technical Architecture
 
-### Portfolio Management System
-Full-stack portfolio management platform featuring secure authentication, role-based access control, and investment tracking.
-
-**Tech:** Next.js • TypeScript • PostgreSQL • Prisma ORM
-
----
-
-### Multi-Tenant SaaS Dashboard
-Scalable SaaS application with tenant isolation, secure user management, and role-based authorization.
-
-**Tech:** Next.js • TypeScript • PostgreSQL • Prisma ORM
-
----
-
-### RSC Sentinel
-Developer-focused diagnostic tool for analyzing and optimizing React Server Component performance.
-
-**Tech:** Next.js • TypeScript • React.js
-
----
-
-### AETHER AI Agent
-AI-powered full-stack assistant designed for intelligent workflow automation and productivity enhancement.
-
-**Tech:** Next.js • TypeScript • AI APIs
-
----
-
-## Experience Highlights
-
-- Completed multiple Full Stack Development internships.
-- Built production-ready web applications using modern technologies.
-- Developed scalable SaaS and portfolio management solutions.
-- Worked with REST APIs, authentication systems, databases, and cloud deployment workflows.
-
----
-
-
-## Current Focus
-
-- Full Stack Development
-- Software Engineering
-- Scalable Web Applications
-- System Design Fundamentals
-- Modern JavaScript Ecosystem
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+    <img alt="Technical Architecture Matrix" src="./assets/stack-dark.svg" width="100%" />
+  </picture>
+</p>
 
 ---
 
 ## Connect
 
-📩 Open to internships, collaboration opportunities, and entry-level Software Engineering roles.
+Open to full-stack engineering roles and technical collaborations.
 
-🔗 LinkedIn: https://www.linkedin.com/in/abdullah-jan-128587343
-
----
-
-> Build useful things. Keep learning. Stay consistent.
+- LinkedIn: [linkedin.com/in/abdullah-jan-128587343](https://www.linkedin.com/in/abdullah-jan-128587343)
+- GitHub: [github.com/AbdullahJan-007](https://github.com/AbdullahJan-007)

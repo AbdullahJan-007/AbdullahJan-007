@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="210" viewBox="0 0 580 210" role="img" aria-labelledby="title desc">
+  <title id="title">Scholar-Lens</title>
+  <desc id="desc">Citation-grounded academic PDF research platform.</desc>
+  <rect x="0.5" y="0.5" width="579" height="209" rx="10" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="28" y="36" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#C2593F">AI SYSTEMS &amp; RAG</text>
+  <rect x="498" y="21" width="54" height="22" rx="4" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <circle cx="511" cy="32" r="2.5" fill="#C2593F"/>
+  <text x="520" y="35.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" letter-spacing="0.6" fill="#27272A">LIVE</text>
+  <text x="28" y="70" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4" fill="#09090B">Scholar-Lens</text>
+  <text x="28" y="99" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#52525B">Citation-grounded academic PDF research platform. Inspect</text>
+  <text x="28" y="119" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#52525B">50 MB PDFs side by side, compare papers, and verify answers</text>
+  <text x="28" y="139" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#52525B">directly against retrieved evidence.</text>
+  <rect x="28" y="162" width="84" height="24" rx="5" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="70" y="178" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#27272A">Next.js 15</text>
+  <rect x="120" y="162" width="132" height="24" rx="5" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="186" y="178" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#27272A">Supabase pgvector</text>
+  <rect x="260" y="162" width="44" height="24" rx="5" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="282" y="178" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#27272A">RLS</text>
+  <rect x="312" y="162" width="62" height="24" rx="5" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="343" y="178" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#27272A">Gemini</text>
+</svg>

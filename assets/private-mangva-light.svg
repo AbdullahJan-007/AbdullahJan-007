@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="144" viewBox="0 0 1200 144" role="img" aria-labelledby="title desc">
+  <title id="title">MANGVA</title>
+  <desc id="desc">Campus and village multi-role delivery platform moving from React PWAs to Flutter.</desc>
+  <rect x="0.5" y="0.5" width="1199" height="143" rx="10" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
+  <rect x="24" y="24" width="3" height="96" rx="1.5" fill="#C2593F"/>
+  <!-- Left content column -->
+  <text x="44" y="36" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#C2593F">HYPERLOCAL DELIVERY · FRONTEND &amp; MOBILE</text>
+  <text x="44" y="65" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="-0.4" fill="#09090B">MANGVA</text>
+  <text x="44" y="90" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#52525B">Campus and village multi-role delivery platform (Customer, Shop, Rider, Admin) built as React</text>
+  <text x="44" y="109" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#52525B">TypeScript PWAs in a Turborepo monorepo on Supabase RLS, now moving into a Flutter mobile app.</text>
+  <!-- Divider -->
+  <line x1="788" y1="24" x2="788" y2="120" stroke="#E4E4E7" stroke-width="1"/>
+  <!-- Right status & pills -->
+  <rect x="814" y="22" width="168" height="22" rx="4" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="898" y="36.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" letter-spacing="0.6" fill="#52525B">EXPANDING TO FLUTTER</text>
+  <!-- Pill row 1 -->
+  <rect x="814" y="60" width="126" height="24" rx="5" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="877" y="76" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#27272A">React · Vite PWA</text>
+  <rect x="948" y="60" width="84" height="24" rx="5" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="990" y="76" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#27272A">Turborepo</text>
+  <rect x="1040" y="60" width="104" height="24" rx="5" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="1092" y="76" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#27272A">Supabase RLS</text>
+  <!-- Pill row 2 -->
+  <rect x="814" y="92" width="126" height="24" rx="5" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="877" y="108" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#27272A">Cloudflare Pages</text>
+  <rect x="948" y="92" width="68" height="24" rx="5" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="982" y="108" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#27272A">Flutter</text>
+</svg>

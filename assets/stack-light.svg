@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-labelledby="title desc">
+  <title id="title">Technical Architecture Matrix</title>
+  <desc id="desc">Four architectural layers covering frontend, backend, AI retrieval, and systems tooling.</desc>
+  <rect x="0.5" y="0.5" width="1199" height="229" rx="12" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
+  <!-- Top hairline header -->
+  <text x="36" y="38" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.5" fill="#C2593F">TECHNICAL ARCHITECTURE</text>
+  <text x="1164" y="38" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#71717A">FOUR LAYERS</text>
+  <line x1="0" y1="56" x2="1200" y2="56" stroke="#E4E4E7" stroke-width="1"/>
+  <!-- Vertical column dividers -->
+  <line x1="300" y1="56" x2="300" y2="230" stroke="#E4E4E7" stroke-width="1"/>
+  <line x1="600" y1="56" x2="600" y2="230" stroke="#E4E4E7" stroke-width="1"/>
+  <line x1="900" y1="56" x2="900" y2="230" stroke="#E4E4E7" stroke-width="1"/>
+  <!-- Column 1 -->
+  <text x="36" y="92" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#C2593F">01  FRONTEND &amp; UI</text>
+  <text x="36" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#09090B">Next.js 15 (App Router)</text>
+  <text x="36" y="148" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#52525B">React · TypeScript</text>
+  <text x="36" y="170" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#52525B">React Native · Flutter</text>
+  <text x="36" y="192" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#71717A">Tailwind CSS · PWA</text>
+  <!-- Column 2 -->
+  <text x="336" y="92" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#C2593F">02  BACKEND &amp; DATA</text>
+  <text x="336" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#09090B">Node.js · Fastify · PostgreSQL</text>
+  <text x="336" y="148" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#52525B">Prisma · Supabase (RLS)</text>
+  <text x="336" y="170" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#52525B">Firestore · Redis · MongoDB</text>
+  <text x="336" y="192" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#71717A">Cloudflare R2 · SSE · JWT</text>
+  <!-- Column 3 -->
+  <text x="636" y="92" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#C2593F">03  AI &amp; RETRIEVAL</text>
+  <text x="636" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#09090B">RAG Pipelines · pgvector</text>
+  <text x="636" y="148" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#52525B">Google Gemini API</text>
+  <text x="636" y="170" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#52525B">Citation Verification</text>
+  <text x="636" y="192" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#71717A">Codebase-Aware Agents</text>
+  <!-- Column 4 -->
+  <text x="936" y="92" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#C2593F">04  SYSTEMS &amp; TOOLING</text>
+  <text x="936" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#09090B">Zero-Dep Node CLIs</text>
+  <text x="936" y="148" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#52525B">RSC Security Guards</text>
+  <text x="936" y="170" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#52525B">GitHub Actions · CI Gating</text>
+  <text x="936" y="192" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#71717A">SQLCipher · Offline Sync</text>
+</svg>

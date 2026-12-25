@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="210" viewBox="0 0 580 210" role="img" aria-labelledby="title desc">
+  <title id="title">Food-Delivery Ops Console</title>
+  <desc id="desc">Multi-tenant storefront and admin kitchen console with SSE order tracking and 65 automated tests.</desc>
+  <rect x="0.5" y="0.5" width="579" height="209" rx="10" fill="#111114" stroke="#27272A" stroke-width="1"/>
+  <text x="28" y="36" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#E07A5F">MULTI-TENANT SAAS</text>
+  <text x="28" y="70" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4" fill="#FAFAFA">Food-Delivery Ops Console</text>
+  <text x="28" y="99" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#A1A1AA">Multi-tenant storefront and admin kitchen console with</text>
+  <text x="28" y="119" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#A1A1AA">real-time SSE tracking, RBAC JWT auth, traffic shield,</text>
+  <text x="28" y="139" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#A1A1AA">CI/CD, and 65 automated tests.</text>
+  <rect x="28" y="162" width="56" height="24" rx="5" fill="#18181B" stroke="#27272A" stroke-width="1"/>
+  <text x="56" y="178" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#D4D4D8">React</text>
+  <rect x="92" y="162" width="68" height="24" rx="5" fill="#18181B" stroke="#27272A" stroke-width="1"/>
+  <text x="126" y="178" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#D4D4D8">Node.js</text>
+  <rect x="168" y="162" width="68" height="24" rx="5" fill="#18181B" stroke="#27272A" stroke-width="1"/>
+  <text x="202" y="178" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#D4D4D8">MongoDB</text>
+  <rect x="244" y="162" width="44" height="24" rx="5" fill="#18181B" stroke="#27272A" stroke-width="1"/>
+  <text x="266" y="178" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#D4D4D8">SSE</text>
+  <rect x="296" y="162" width="76" height="24" rx="5" fill="#18181B" stroke="#27272A" stroke-width="1"/>
+  <text x="334" y="178" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#D4D4D8">65 Tests</text>
+</svg>
