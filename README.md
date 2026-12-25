@@ -8,10 +8,13 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/abdullah-jan-128587343">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=linkedin&logoColor=E07A5F" />
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Profile-18181B?style=flat-square&logo=linkedin&logoColor=E07A5F&labelColor=111114" />
   </a>
-  <a href="https://github.com/AbdullahJan-007">
-    <img alt="GitHub" src="https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=E07A5F" />
+  <a href="mailto:abdullahjadoon0070@gmail.com">
+    <img alt="Email" src="https://img.shields.io/badge/Email-abdullahjadoon0070%40gmail.com-18181B?style=flat-square&logo=gmail&logoColor=E07A5F&labelColor=111114" />
+  </a>
+  <a href="https://wa.me/923115696266">
+    <img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-%2B92%203115696266-18181B?style=flat-square&logo=whatsapp&logoColor=E07A5F&labelColor=111114" />
   </a>
 </p>
 
@@ -115,13 +118,3 @@ Client builds and private products currently in active development.
     <img alt="Technical Architecture Matrix" src="./assets/stack-dark.svg" width="100%" />
   </picture>
 </p>
-
----
-
-## Connect
-
-Open to full-stack engineering roles and technical collaborations.
-
-- LinkedIn: [linkedin.com/in/abdullah-jan-128587343](https://www.linkedin.com/in/abdullah-jan-128587343)
-- Email: [abdullahjadoon0070@gmail.com](mailto:abdullahjadoon0070@gmail.com)
-- Phone: [+92 3115696266](tel:+923115696266)
