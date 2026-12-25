@@ -1,29 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="144" viewBox="0 0 1200 144" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="210" viewBox="0 0 580 210" role="img" aria-labelledby="title desc">
   <title id="title">Portfolio Manager</title>
   <desc id="desc">Full-stack portfolio CMS with JWT authentication and instant live previews.</desc>
-  <rect x="0.5" y="0.5" width="1199" height="143" rx="10" fill="#111114" stroke="#27272A" stroke-width="1"/>
-  <rect x="24" y="24" width="3" height="96" rx="1.5" fill="#E07A5F"/>
-  <!-- Left content column -->
-  <text x="44" y="36" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#E07A5F">FULL-STACK CMS · PORTFOLIO PLATFORM</text>
-  <text x="44" y="65" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="-0.4" fill="#FAFAFA">Portfolio Manager</text>
-  <text x="44" y="90" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#A1A1AA">Full-stack portfolio CMS with registration, profile, skills, and project management</text>
-  <text x="44" y="109" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#A1A1AA">through a clean dashboard. Includes JWT authentication and instant live previews.</text>
-  <!-- Divider -->
-  <line x1="788" y1="24" x2="788" y2="120" stroke="#27272A" stroke-width="1"/>
-  <!-- Right status & pills -->
-  <rect x="814" y="22" width="126" height="22" rx="4" fill="#18181B" stroke="#27272A" stroke-width="1"/>
-  <circle cx="827" cy="33" r="2.5" fill="#E07A5F"/>
-  <text x="836" y="36.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" letter-spacing="0.6" fill="#D4D4D8">LIVE · VERCEL</text>
-  <!-- Pill row 1 -->
-  <rect x="814" y="60" width="84" height="24" rx="5" fill="#18181B" stroke="#27272A" stroke-width="1"/>
-  <text x="856" y="76" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#D4D4D8">Next.js 14</text>
-  <rect x="906" y="60" width="86" height="24" rx="5" fill="#18181B" stroke="#27272A" stroke-width="1"/>
-  <text x="949" y="76" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#D4D4D8">TypeScript</text>
-  <rect x="1000" y="60" width="62" height="24" rx="5" fill="#18181B" stroke="#27272A" stroke-width="1"/>
-  <text x="1031" y="76" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#D4D4D8">Prisma</text>
-  <!-- Pill row 2 -->
-  <rect x="814" y="92" width="88" height="24" rx="5" fill="#18181B" stroke="#27272A" stroke-width="1"/>
-  <text x="858" y="108" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#D4D4D8">PostgreSQL</text>
-  <rect x="910" y="92" width="76" height="24" rx="5" fill="#18181B" stroke="#27272A" stroke-width="1"/>
-  <text x="948" y="108" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#D4D4D8">JWT Auth</text>
+  <rect x="0.5" y="0.5" width="579" height="209" rx="10" fill="#111114" stroke="#27272A" stroke-width="1"/>
+  <text x="28" y="36" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#E07A5F">FULL-STACK CMS</text>
+  <rect x="498" y="21" width="54" height="22" rx="4" fill="#18181B" stroke="#27272A" stroke-width="1"/>
+  <circle cx="511" cy="32" r="2.5" fill="#E07A5F"/>
+  <text x="520" y="35.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" letter-spacing="0.6" fill="#D4D4D8">LIVE</text>
+  <text x="28" y="70" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4" fill="#FAFAFA">Portfolio Manager</text>
+  <text x="28" y="99" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#A1A1AA">Full-stack portfolio CMS with profile, skills, and project</text>
+  <text x="28" y="119" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#A1A1AA">management through a clean dashboard. Includes JWT</text>
+  <text x="28" y="139" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#A1A1AA">authentication and instant live previews.</text>
+  <rect x="28" y="162" width="84" height="24" rx="5" fill="#18181B" stroke="#27272A" stroke-width="1"/>
+  <text x="70" y="178" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#D4D4D8">Next.js 14</text>
+  <rect x="120" y="162" width="86" height="24" rx="5" fill="#18181B" stroke="#27272A" stroke-width="1"/>
+  <text x="163" y="178" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#D4D4D8">TypeScript</text>
+  <rect x="214" y="162" width="62" height="24" rx="5" fill="#18181B" stroke="#27272A" stroke-width="1"/>
+  <text x="245" y="178" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#D4D4D8">Prisma</text>
+  <rect x="284" y="162" width="88" height="24" rx="5" fill="#18181B" stroke="#27272A" stroke-width="1"/>
+  <text x="328" y="178" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#D4D4D8">PostgreSQL</text>
+  <rect x="380" y="162" width="76" height="24" rx="5" fill="#18181B" stroke="#27272A" stroke-width="1"/>
+  <text x="418" y="178" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#D4D4D8">JWT Auth</text>
 </svg>

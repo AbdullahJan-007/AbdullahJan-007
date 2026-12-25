@@ -75,15 +75,17 @@ Public web apps deployed on Vercel and free open-source tools on npm and Open VS
       </picture>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/card-portfolio-manager-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/card-portfolio-manager-light.svg" />
+        <img alt="Portfolio Manager project card" src="./assets/card-portfolio-manager-dark.svg" width="100%" />
+      </picture>
+    </td>
+    <td width="50%"></td>
+  </tr>
 </table>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-portfolio-manager-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/card-portfolio-manager-light.svg" />
-    <img alt="Portfolio Manager project card" src="./assets/card-portfolio-manager-dark.svg" width="100%" />
-  </picture>
-</p>
 
 ---
 
